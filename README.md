@@ -1,7 +1,7 @@
 # SPT Global Chat
 
 **Shelved (2026-10-01), never released -- nothing here is ready to install.** Phase 1
-is written and tested but has never run: see CLAUDE.md for where it stopped.
+is written and tested but has never run.
 
 A chat box for SPT that talks to every other player running the mod: docked on the
 main menu, and a small overlay in raid.
